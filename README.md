@@ -14,6 +14,7 @@ Characters from a game on each console, over diagonal stripes in its colours, wi
 Stripes: Characters, by manofcience. Character art is official game art, owned by its publishers:
 - Super Nintendo: Mario & Yoshi, Super Mario World (Nintendo). Logo rebuilt from public-domain Commons files.
 - Sega Genesis: Sonic & Tails, Sonic the Hedgehog 2 (SEGA). Logo: public-domain Commons file.
+- Sega CD: Sonic and Metal Sonic, the official Sonic Origins renders (Sega; Sonic Origins includes Sonic CD), Sonic Wiki; on dark blue (the US box spine) with a faint rainbow disc behind them. Logo: "Sega CD Logo (USA).svg", public-domain Commons file.
 - PlayStation: Cloud riding a chocobo by Tetsuya Nomura, official Final Fantasy VII artwork (Square), Final Fantasy Wiki; cut from its white background; bands sampled from the art. Logo: public-domain Commons files.
 - NES: Raccoon Mario, Super Mario Bros. 3 (Nintendo), Super Mario Wiki. Logo: public-domain Commons file, lettering recoloured white.
 - Game Boy: Donkey Kong carrying Pauline, Donkey Kong (1994, Nintendo), Super Mario Wiki. Logo: public-domain Commons file, filled white.
@@ -52,6 +53,7 @@ Stripes: Full Art, by manofcience: official key art behind each platform's bands
 - Nintendo DS: Castlevania: Order of Ecclesia cover painting of Shanoa (Konami), from the Castlevania Dominus Collection key art (PlayStation Store); widened on the left with its own sky (under the bands); bands sampled from the art.
 - Nintendo 3DS: Animal Crossing: New Leaf box artwork (Nintendo), Animal Crossing Wiki; widened on the left with a mirror of its own edge (under the bands); bands sampled from the art.
 - Sega Genesis: Sonic the Hedgehog 3 Japanese Mega Drive box painting (Sega), textless; widened on the left with its own jungle; bands sampled from the painting.
+- Sega CD: Sonic CD US Sega CD box painting by Greg Martin (Sega), Sonic Wiki; upscaled (Real-ESRGAN) and cleaned, its left edge mirrored under the bands; bands sampled from the painting.
 - Sega Master System: Sonic Chaos European Master System box painting (Sega), Sonic Wiki; two edge-cut rings painted out, sky added above, and the painting's own clouds and sky continued on the left; bands sampled from the painting.
 - Sega Game Gear: Sonic the Hedgehog Triple Trouble US box painting (Sega), textless, Sonic Wiki; the painting's own sky and snow wave continued on the left; bands sampled from the painting.
 - Sega Saturn: Panzer Dragoon Saga (AZEL: Panzer Dragoon RPG) main illustration (Sega), Sega Retro (from Sega Forever's posts); widened on the left with its own misty sky; bands sampled from the art.
