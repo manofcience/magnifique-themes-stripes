@@ -8,7 +8,7 @@ The art in these themes is official game art and belongs to its publishers; the 
 
 ## Stripes: Characters
 
-Characters from a game on each console, over diagonal stripes in its colours, with its logo.
+Characters from a game on each console, over diagonal stripes in its colors, with its logo.
 
 ```text
 Stripes: Characters, by manofcience. Character art is official game art, owned by its publishers:
@@ -17,22 +17,22 @@ Stripes: Characters, by manofcience. Character art is official game art, owned b
 - Sega CD: Sonic and Metal Sonic, the official Sonic Origins renders (Sega; Sonic Origins includes Sonic CD), Sonic Wiki; on dark blue (the US box spine) with a faint rainbow disc behind them. Logo: "Sega CD Logo (USA).svg", public-domain Commons file.
 - Sega 32X: Tempo and Katy, from the Japanese manual of Tempo (Sega / Red Company, 1995, Super 32X), cut from the page and enlarged (Real-ESRGAN); on the Tempo box's royal blue with confetti and music notes drawn after it. Logo: "Sega 32X logo.svg", public-domain Commons file.
 - PlayStation: Cloud riding a chocobo by Tetsuya Nomura, official Final Fantasy VII artwork (Square), Final Fantasy Wiki; cut from its white background; bands sampled from the art. Logo: public-domain Commons files.
-- NES: Raccoon Mario, Super Mario Bros. 3 (Nintendo), Super Mario Wiki. Logo: public-domain Commons file, lettering recoloured white.
+- NES: Raccoon Mario, Super Mario Bros. 3 (Nintendo), Super Mario Wiki. Logo: public-domain Commons file, lettering recolored white.
 - Game Boy: Donkey Kong carrying Pauline, Donkey Kong (1994, Nintendo), Super Mario Wiki. Logo: public-domain Commons file, filled white.
 - Game Boy Color: Wario from the Wario Land 3 cover (Nintendo), Super Mario Wiki; scan dust and scratches cleaned. Logo: public-domain Commons file, GAME BOY in white, COLOR outlined in white.
-- Game Boy Advance: Garet, Isaac, Mia and Ivan, four official Golden Sun (Camelot / Nintendo) artworks arranged together, Golden Sun Wiki; paper gaps filled with the colours beside them. Logo: public-domain Commons file, unchanged.
-- Nintendo 64: Link and Tatl, official The Legend of Zelda: Majora's Mask artwork (Nintendo), Zelda Wiki; bands sampled from the art. Logo: public-domain Commons file, NINTENDO recoloured white.
-- Nintendo DS: Phoenix Wright and Apollo Justice, official character renders from Phoenix Wright: Ace Attorney Trilogy and Apollo Justice: Ace Attorney Trilogy (Capcom; re-releases of the DS games), Ace Attorney Wiki. Logo: public-domain Commons file, lettering recoloured white.
-- Nintendo 3DS: Mario & Luigi Bros. Attack, Mario & Luigi: Dream Team (Nintendo), Super Mario Wiki. Logo: public-domain Commons file, lettering recoloured white.
+- Game Boy Advance: Garet, Isaac, Mia and Ivan, four official Golden Sun (Camelot / Nintendo) artworks arranged together, Golden Sun Wiki; paper gaps filled with the colors beside them. Logo: public-domain Commons file, unchanged.
+- Nintendo 64: Link and Tatl, official The Legend of Zelda: Majora's Mask artwork (Nintendo), Zelda Wiki; bands sampled from the art. Logo: public-domain Commons file, NINTENDO recolored white.
+- Nintendo DS: Phoenix Wright and Apollo Justice, official character renders from Phoenix Wright: Ace Attorney Trilogy and Apollo Justice: Ace Attorney Trilogy (Capcom; re-releases of the DS games), Ace Attorney Wiki. Logo: public-domain Commons file, lettering recolored white.
+- Nintendo 3DS: Mario & Luigi Bros. Attack, Mario & Luigi: Dream Team (Nintendo), Super Mario Wiki. Logo: public-domain Commons file, lettering recolored white.
 - Sega Master System: Hu-Man, Lion-Man, Hawk-Man, Lizard-Man, Mouse-Man and Piranha-Man, six official Wonder Boy III: The Dragon's Trap (Westone / Sega) artworks arranged together, Sega Retro. Logos: public-domain Commons files (SEGA in blue, Master System in red), both outlined in white.
-- Sega Game Gear: Sonic and Knuckles, official Sonic Blast (Sega) artwork, Sonic Wiki. Logo: public-domain Commons file, lettering recoloured white.
-- Sega Saturn: Serena, Ginjirou, Han, Randy (with Nando) and Nicole, five official character artworks from Guardian Heroes (Treasure / Sega; the 2011 re-release's art) arranged together, Sega Retro via the Internet Archive. Logo: public-domain Commons file, lettering recoloured white.
+- Sega Game Gear: Sonic and Knuckles, official Sonic Blast (Sega) artwork, Sonic Wiki. Logo: public-domain Commons file, lettering recolored white.
+- Sega Saturn: Serena, Ginjirou, Han, Randy (with Nando) and Nicole, five official character artworks from Guardian Heroes (Treasure / Sega; the 2011 re-release's art) arranged together, Sega Retro via the Internet Archive. Logo: public-domain Commons file, lettering recolored white.
 - Sega Dreamcast: Sonic, Tails, Knuckles and Amy, four official Sonic Adventure (Sonic Team / Sega) artworks arranged together, Sonic Wiki. Logo: public-domain Commons file, rearranged horizontally and outlined in white.
-- PlayStation 2: Jak on his JET-Board, official Jak II (Naughty Dog / Sony) promo render, Jak and Daxter Wiki. Logo: public-domain Commons file, wordmark recoloured white.
+- PlayStation 2: Jak on his JET-Board, official Jak II (Naughty Dog / Sony) promo render, Jak and Daxter Wiki. Logo: public-domain Commons file, wordmark recolored white.
 - PlayStation Portable: Zack Fair, the official Crisis Core -Final Fantasy VII- Reunion render (Square Enix), Final Fantasy Wiki. Logo: public-domain Commons file, outlined in white.
 - PlayStation Vita: Kat falling with Dusty, official Gravity Rush Remastered (Sony Interactive Entertainment; remaster of the Vita game) artwork from its PlayStation Store page. Logo: public-domain Commons file, black with a white outline.
-- Nintendo GameCube: Mario and Luigi, official Mario Kart: Double Dash!! (Nintendo) artwork, Super Mario Wiki. Logo: CC0 Commons cube symbol and the public-domain Commons wordmark, recoloured indigo and outlined in white.
-- Nintendo Wii: Mario, official Super Mario Galaxy (Nintendo) spin artwork, Super Mario Wiki. Logo: public-domain Commons file, recoloured darker grey and outlined in white.
+- Nintendo GameCube: Mario and Luigi, official Mario Kart: Double Dash!! (Nintendo) artwork, Super Mario Wiki. Logo: CC0 Commons cube symbol and the public-domain Commons wordmark, recolored indigo and outlined in white.
+- Nintendo Wii: Mario, official Super Mario Galaxy (Nintendo) spin artwork, Super Mario Wiki. Logo: public-domain Commons file, recolored darker gray and outlined in white.
 - Arcade (MAME): Pac-Man and friends on a floating arcade island, official Pac-Man Museum+ (Bandai Namco; collection of the arcade games) group artwork, Pac-Man Wiki. Logo: public-domain Commons file, outlined in white.
 - Android: three skateboarding Android robots, "Android robot skateboarding" by Bersam (CC BY 3.0, Wikimedia Commons), split and rearranged; bands from the art. Logo: the 2023 robot head (Commons "Android Robot Head 2023.svg", public domain, trademarked) with "Android" in Archivo Black (SIL Open Font License). The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Android is a trademark of Google LLC.
 - Favorites: drawn for the theme (three faceted gold stars on purple; "Favorites" in Archivo Black, SIL Open Font License); no outside art.
@@ -40,7 +40,7 @@ Stripes: Characters, by manofcience. Character art is official game art, owned b
 
 ## Stripes: Full Art
 
-Key art from a game on each console fills the screen, with its logo on stripes in colours from the art.
+Key art from a game on each console fills the screen, with its logo on stripes in colors from the art.
 
 ```text
 Stripes: Full Art, by manofcience: official key art behind each platform's bands and logo. All artwork belongs to its owners; logos are the same public-domain / CC0 Commons files as Stripes: Characters.
@@ -64,8 +64,8 @@ Stripes: Full Art, by manofcience: official key art behind each platform's bands
 - PlayStation 2: Final Fantasy XII The Zodiac Age cast key visual (Square Enix; remaster of the PS2 game), Steam store; bands sampled from the art.
 - PlayStation Portable: Crisis Core -Final Fantasy VII- Reunion key art (Square Enix; re-release of the PSP game), Final Fantasy Wiki, at full size; bands sampled from the art.
 - PlayStation Vita: Freedom Wars Remastered key art (Bandai Namco / Sony Interactive Entertainment; remaster of the Vita game) from its PlayStation Store page; bands sampled from the art.
-- Nintendo GameCube: The Legend of Zelda: The Wind Waker cast scene (Nintendo; HD re-release art), Zelda Wiki; widened on the left with its own parchment (under the bands) so Link is centred; bands sampled from the art.
-- Nintendo Wii: Donkey Kong Country Returns key art (Nintendo; HD re-release art), Super Mario Wiki; widened on the left with a mirror of its own edge (under the bands) so DK and Diddy are centred; bands sampled from the art.
+- Nintendo GameCube: The Legend of Zelda: The Wind Waker cast scene (Nintendo; HD re-release art), Zelda Wiki; widened on the left with its own parchment (under the bands) so Link is centered; bands sampled from the art.
+- Nintendo Wii: Donkey Kong Country Returns key art (Nintendo; HD re-release art), Super Mario Wiki; widened on the left with a mirror of its own edge (under the bands) so DK and Diddy are centered; bands sampled from the art.
 - Arcade (MAME): MARVEL vs. CAPCOM Fighting Collection: Arcade Classics key art (Capcom; 2024 collection of the arcade games), Street Fighter Wiki; bands sampled from the art.
 - Android: "Army of android robots" by Yuri Samoilov (CC BY 3.0, Wikimedia Commons), cropped and widened on the left with a mirror of its own edge (under the bands); bands sampled from the art. Logo: the 2023 robot head (Commons "Android Robot Head 2023.svg", public domain, trademarked) with "Android" in Archivo Black (SIL Open Font License). The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Android is a trademark of Google LLC.
 - Favorites: drawn for the theme (a faceted gold star on cream rays; "Favorites" in Archivo Black, SIL Open Font License); no outside art.
